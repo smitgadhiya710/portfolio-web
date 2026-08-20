@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.tmp-pdf/
+*.tsbuildinfo
+.DS_Store
